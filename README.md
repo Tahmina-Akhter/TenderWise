@@ -74,6 +74,3 @@ TenderPilot aims to support this target by reducing information and documentatio
 This project is licensed under the MIT License. See the `LICENSE` file for details.
 
 ---
-
-**Aethermind 2026 | BUCC**
-
