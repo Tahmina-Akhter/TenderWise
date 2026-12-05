@@ -67,7 +67,7 @@ TenderBondhu aims to support this target by reducing information and documentati
 
 ##  Prototype
 
-**Live Prototype:** https://tenderpilot01.netlify.app/#dashboard
+**Live Prototype:** tenderwisee.netlify.app
 
 ## License
 
