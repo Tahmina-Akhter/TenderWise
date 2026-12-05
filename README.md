@@ -54,7 +54,8 @@ The platform aims to make tender preparation more accessible, structured, and ma
 
 ## AI Tools and External Resources
 
-- AI Tools:Claude (Free Version): Used for AI-assisted prototype development, including support with code generation and implementation.
+- AI Tools:
+- Claude (Free Version): Used for AI-assisted prototype development, including support with code generation and implementation.
   
  -Google Gemini Pro: Used to create the AI-assisted project pitch video.
   
