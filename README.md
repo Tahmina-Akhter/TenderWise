@@ -54,12 +54,11 @@ The platform aims to make tender preparation more accessible, structured, and ma
 
 ## AI Tools and External Resources
 
-- AI Tools:
+AI Tools:
 - Claude (Free Version): Used for AI-assisted prototype development, including support with code generation and implementation.
+-Google Gemini Pro: Used to create the AI-assisted project pitch video.
   
- -Google Gemini Pro: Used to create the AI-assisted project pitch video.
-  
-- External APIs and Open-Source Resources:
+External APIs and Open-Source Resources:
 - PDF.js v3.11.174: Open-source library used for extracting text from uploaded PDF documents.
 - Cloudflare CDN: Used to load PDF.js.
 - Google Fonts: Manrope and Noto Sans Bengali for bilingual typography.
