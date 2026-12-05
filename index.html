@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TenderWise – টেন্ডারওয়াইজ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="sidebar" aria-label="Main">
+  <div class="brand" role="button" tabindex="0"><span class="logo">T</span><span id="brand"></span></div>
+  <nav id="nav"></nav>
+  <p class="side-note" id="sideNote"></p>
+</aside>
+<div class="main">
+  <header class="topbar">
+    <div class="crumb"><button class="home" data-go="home" aria-label="Home">🏠</button> <span id="crumb"></span></div>
+    <div class="userbar" id="userbar"></div>
+    <div class="lang" role="group" aria-label="Language">
+      <button data-l="bn">বাংলা</button><button data-l="en">English</button>
+    </div>
+  </header>
+  <div class="demo" id="demo" hidden></div>
+  <main id="view" tabindex="-1"></main>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="engine.js"></script>
+<script src="samples.js"></script>
+<script src="auth.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
